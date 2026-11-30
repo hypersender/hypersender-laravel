@@ -6,7 +6,7 @@
         "laravel",
         "hypersender-laravel"
     ],
-    "homepage": "https://github.com/hypersender/hypersender-laravel",
+    "homepage": "https://hypersender.com",
     "license": "MIT",
     "authors": [
         {
@@ -15,6 +15,9 @@
             "role": "Developer"
         }
     ],
+    "support": {
+        "docs": "https://docs.hypersender.com/v2/packages-and-sdks/laravel/installation"
+    },
     "require": {
         "php": "^8.2",
         "spatie/laravel-package-tools": "^1.16",

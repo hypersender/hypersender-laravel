@@ -9,7 +9,7 @@
 
 # Introduction
 
-A robust Laravel SDK for interacting with the Hypersender Api.
+A robust Laravel SDK for interacting with the [Hypersender](https://hypersender.com) API. For a walkthrough of sending WhatsApp, SMS and OTP messages from Laravel, read the [Laravel WhatsApp package guide](https://hypersender.com/en/blog/laravel-whatsapp-package).
 
 # Installation
 
