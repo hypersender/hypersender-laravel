@@ -9,7 +9,7 @@
 
 # Introduction
 
-A robust Laravel SDK for interacting with the [Hypersender](https://hypersender.com) API. For a walkthrough of sending WhatsApp, SMS and OTP messages from Laravel, read the [Laravel WhatsApp package guide](https://hypersender.com/en/blog/laravel-whatsapp-package).
+A robust Laravel SDK for interacting with the [Hypersender](https://hypersender.com/en) API. For a walkthrough of sending WhatsApp, SMS and OTP messages from Laravel, read the [Laravel WhatsApp package guide](https://hypersender.com/en/blog/laravel-whatsapp-package) or [How to Send WhatsApp Messages in Laravel](https://hypersender.com/en/blog/how-to-send-whatsapp-messages-in-laravel).
 
 # Installation
 
@@ -22,6 +22,12 @@ composer require hypersender/hypersender-laravel
 # Official Documentation
 
 You can find the official documentation at [Hypersender Laravel SDK Documentation](https://docs.hypersender.com/v2/packages-and-sdks/laravel/installation).
+
+## Resources
+
+- [WhatsApp OTP API](https://hypersender.com/en/uses/whatsapp-otp) — send and verify one-time passcodes over WhatsApp
+- [All Hypersender SDKs](https://hypersender.com/en/sdks) — Laravel, Node.js, Python, Go, and Rust
+- [Pricing](https://hypersender.com/en/whatsapp-api-pricing) — flat monthly rate per number, unlimited messages
 
 ## Changelog
 
